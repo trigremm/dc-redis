@@ -1,30 +1,65 @@
-# .editorconfig
+# EditorConfig: http://EditorConfig.org
 
 root = true
 
 [*]
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+charset = utf-8
+
+###########################
+# Python
+###########################
+[*.py]
+indent_style = space
+indent_size = 4
+
+###########################
+# JSON, JS, YAML, HTML, CSS
+###########################
+[*.{js,json,yml,yaml,html,css}]
 indent_style = space
 indent_size = 2
-end_of_line = lf
-charset = utf-8
-trim_trailing_whitespace = true
-insert_final_newline = true
 
-[*.yml]
-indent_size = 2
-
-[*.yaml]
-indent_size = 2
-
-[{.env,.env.*.sample}]
-indent_size = 2
+###########################
+# Markdown
+###########################
+[*.md]
 trim_trailing_whitespace = false
+indent_style = space
+indent_size = 2
 
-[Makefile]
+###########################
+# Makefiles
+###########################
+[{Makefile,*.mk}]
 indent_style = tab
 
-[.gitignore]
+###########################
+# Shell scripts
+###########################
+[*.sh]
+indent_style = space
 indent_size = 2
 
-[*.md]
+###########################
+# TOML files
+###########################
+[*.toml]
+indent_style = space
+indent_size = 2
+
+###########################
+# EditorConfig itself
+###########################
+[.editorconfig]
+indent_style = space
+indent_size = 2
+
+###########################
+# Ignore binary assets
+###########################
+[*.{png,jpg,jpeg,svg,ttf,woff,woff2,eot,ico}]
+insert_final_newline = false
 trim_trailing_whitespace = false
